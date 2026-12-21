@@ -1,0 +1,77 @@
+{
+  "clauses": [
+    {
+      "excerpt": "the worst case is a projective final measurement",
+      "id": "threeTimeScalarSharpProbability",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n(∀ x y b v : ℝ, 0 ≤ x → x ≤ 1 → 0 ≤ y → y ≤ 1 → 0 ≤ b → b ≤ 1 →\n    0 ≤ v → v ≤ 1/4 → (4*v)^2 ≤ b^2*(1-x^2)*(1-y^2) →\n    (1+x)*(2-b+b*y)/8 ≤ tt_optimalGuess v) ∧\n  (∀ v : ℝ, 0 ≤ v → v ≤ 1/4 → ∃ x y b : ℝ,\n    0 ≤ x ∧ x ≤ 1 ∧ 0 ≤ y ∧ y ≤ 1 ∧ 0 ≤ b ∧ b ≤ 1 ∧\n    (4*v)^2 = b^2*(1-x^2)*(1-y^2) ∧\n    (1+x)*(2-b+b*y)/8 = tt_optimalGuess v)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-ca1120ccd77b9e7b0775926b7d429618f4d90345",
+  "reading": {
+    "en": {
+      "contribution": "Express and independently prove the source claim as a closed Lean proposition.",
+      "credit": "Carli, Melegari and Solinas establish this result in the fixed paper. The finite Lean development independently verifies it from the stated Bloch model. The original paper credits Nath, Saha, Home and Sinha for the two-time optimization and strategy.",
+      "motivation": "The two explicit optimization steps of Appendix A reduce to this sharp real inequality. The independent proof uses the effective longitudinal correlation of the final detector, followed by two square inequalities. It covers the closed scalar interval including the endpoint by direct substitution.",
+      "statement": "For $x,y,b\\in[0,1]$ and $v\\in[0,1/4]$ with $(4v)^2\\le b^2(1-x^2)(1-y^2)$, the expression $(1+x)(2-b+by)/8$ is at most $(1+\\sqrt{1-4v})^2/8$. The extremum is attained for every such $v$.",
+      "title": "Sharp scalar optimization for three-time guessing probability"
+    },
+    "zh": {
+      "contribution": "将原文结论写成独立核验的封闭 Lean 命题。",
+      "credit": "保留原论文及其所引用的二时刻研究出处。",
+      "motivation": "核验三时刻顺序测量的概率与最小熵数学结论。",
+      "statement": "对 $x,y,b\\in[0,1]$ 及 $v\\in[0,1/4]$，若 $(4v)^2\\le b^2(1-x^2)(1-y^2)$，则 $(1+x)(2-b+by)/8\\le(1+\\sqrt{1-4v})^2/8$，且每个这样的 $v$ 均可取到上界。",
+      "title": "三时刻猜测概率的精确标量优化"
+    }
+  },
+  "repository": "lean4human/L4H-20261221-214146-F810-ThreeTimeScalarSharpProbability",
+  "review_scope": {
+    "boundary_cases": "All valid finite-dimensional states in the stated experiment, including singular pure states, zero visibility and extremal bias, are included when the theorem hypotheses allow them.",
+    "correspondence": {
+      "conclusion": "For $x,y,b\\in[0,1]$ and $v\\in[0,1/4]$ with $(4v)^2\\le b^2(1-x^2)(1-y^2)$, the expression $(1+x)(2-b+by)/8$ is at most $(1+\\sqrt{1-4v})^2/8$. The extremum is attained for every such $v$.",
+      "correspondence": "The appendix sets the absolute longitudinal components to x and y, and k to four times the violation. Squaring its nonnegative transverse constraint gives precisely the target domain. Maximization over final bias gives the factor two minus visibility plus visibility times the second magnitude. The two steps compute the exact maximum on this entire domain. At the extremum the visibility is one and both magnitudes are the square root of one minus four times the violation.",
+      "definitions": "All four variables are real, the three longitudinal and visibility magnitudes lie between zero and one, and the nonnegative violation is at most one quarter. Impose the squared transverse product constraint from Appendix A.",
+      "hypotheses": "All four variables are real, the three longitudinal and visibility magnitudes lie between zero and one, and the nonnegative violation is at most one quarter. Impose the squared transverse product constraint from Appendix A.",
+      "reviewer": "site-review-zHldrALD1O4AfyyZyKCG8HY8JoGs74IB5E_1Cgftpyo",
+      "scope": "Page 12, Appendix A, subsection 4, Steps 1 and 2 of the proof of Theorem IV.1",
+      "source_statement": "For $x,y,b\\in[0,1]$ and $v\\in[0,1/4]$ with $(4v)^2\\le b^2(1-x^2)(1-y^2)$, the expression $(1+x)(2-b+by)/8$ is at most $(1+\\sqrt{1-4v})^2/8$. The extremum is attained for every such $v$."
+    },
+    "dependencies": "Mathlib finite real matrices, finite sums, absolute values, square roots and logarithms. All six outcome-protocol formulas and the stated scalar optimization are independently proved in Lean.",
+    "domains": "All four variables are real, the three longitudinal and visibility magnitudes lie between zero and one, and the nonnegative violation is at most one quarter. Impose the squared transverse product constraint from Appendix A.",
+    "nonvacuity": "The projective final detector with both absolute longitudinal components equal to the stated square root satisfies the constraint with equality for every parameter in the interval.",
+    "preparer": "site-publication-ca1120ccd77b9e7b0775926b7d429618f4d90345",
+    "reviewer": "site-review-zHldrALD1O4AfyyZyKCG8HY8JoGs74IB5E_1Cgftpyo",
+    "source_sha256": "eff65e6f2c37806ba0994d1693edfb1fdbff2de1ac8a223eb55a2e7702210bd3",
+    "target_digest": "906f61cfef99070c1f03c7b4afa222a95687b98e8f708f0e83a41473b3cd52e3"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Francesco Carli",
+      "Dario Melegari",
+      "Paolo Solinas"
+    ],
+    "locator": "Page 12, Appendix A, subsection 4, Steps 1 and 2 of the proof of Theorem IV.1",
+    "path": "README.md",
+    "prior_credit": "Carli, Melegari and Solinas establish this result in the fixed paper. The finite Lean development independently verifies it from the stated Bloch model. The original paper credits Nath, Saha, Home and Sinha for the two-time optimization and strategy.",
+    "revision": "ca1120ccd77b9e7b0775926b7d429618f4d90345",
+    "sha256": "eff65e6f2c37806ba0994d1693edfb1fdbff2de1ac8a223eb55a2e7702210bd3"
+  },
+  "source_digest": "eff65e6f2c37806ba0994d1693edfb1fdbff2de1ac8a223eb55a2e7702210bd3",
+  "sources": {
+    "README.md": {
+      "sha256": "eff65e6f2c37806ba0994d1693edfb1fdbff2de1ac8a223eb55a2e7702210bd3"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\nopen scoped Matrix\n\nnoncomputable def tt_optimalGuess (v : ℝ) : ℝ := (1 + Real.sqrt (1 - 4*v))^2 / 8\n\ndef wishpool_target_prop : Prop :=\n(∀ x y b v : ℝ, 0 ≤ x → x ≤ 1 → 0 ≤ y → y ≤ 1 → 0 ≤ b → b ≤ 1 →\n    0 ≤ v → v ≤ 1/4 → (4*v)^2 ≤ b^2*(1-x^2)*(1-y^2) →\n    (1+x)*(2-b+b*y)/8 ≤ tt_optimalGuess v) ∧\n  (∀ v : ℝ, 0 ≤ v → v ≤ 1/4 → ∃ x y b : ℝ,\n    0 ≤ x ∧ x ≤ 1 ∧ 0 ≤ y ∧ y ≤ 1 ∧ 0 ≤ b ∧ b ≤ 1 ∧\n    (4*v)^2 = b^2*(1-x^2)*(1-y^2) ∧\n    (1+x)*(2-b+b*y)/8 = tt_optimalGuess v)\n",
+    "state": "preparing",
+    "target_digest": "906f61cfef99070c1f03c7b4afa222a95687b98e8f708f0e83a41473b3cd52e3"
+  },
+  "target_id": "proposition"
+}
