@@ -9,5 +9,35 @@
   "harness_revision": "1380b21ebd6fb5b4bdfead5e585487f932178f23",
   "repository": "lean4human/L4H-20261221-214146-F810-ThreeTimeScalarSharpProbability",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "906f61cfef99070c1f03c7b4afa222a95687b98e8f708f0e83a41473b3cd52e3",
+      "source": {
+        "revision": "ca1120ccd77b9e7b0775926b7d429618f4d90345",
+        "path": "README.md",
+        "sha256": "eff65e6f2c37806ba0994d1693edfb1fdbff2de1ac8a223eb55a2e7702210bd3",
+        "authors": [
+          "Francesco Carli",
+          "Dario Melegari",
+          "Paolo Solinas"
+        ],
+        "locator": "Page 12, Appendix A, subsection 4, Steps 1 and 2 of the proof of Theorem IV.1",
+        "prior_credit": "Carli, Melegari and Solinas establish this result in the fixed paper. The finite Lean development independently verifies it from the stated Bloch model. The original paper credits Nath, Saha, Home and Sinha for the two-time optimization and strategy."
+      },
+      "reading": {
+        "en": {
+          "statement": "For $x,y,b\\in[0,1]$ and $v\\in[0,1/4]$ with $(4v)^2\\le b^2(1-x^2)(1-y^2)$, the expression $(1+x)(2-b+by)/8$ is at most $(1+\\sqrt{1-4v})^2/8$. The extremum is attained for every such $v$.",
+          "title": "Sharp scalar optimization for three-time guessing probability",
+          "value": "The two explicit optimization steps of Appendix A reduce to this sharp real inequality. The independent proof uses the effective longitudinal correlation of the final detector, followed by two square inequalities. It covers the closed scalar interval including the endpoint by direct substitution."
+        },
+        "zh": {
+          "statement": "对 $x,y,b\\in[0,1]$ 及 $v\\in[0,1/4]$，若 $(4v)^2\\le b^2(1-x^2)(1-y^2)$，则 $(1+x)(2-b+by)/8\\le(1+\\sqrt{1-4v})^2/8$，且每个这样的 $v$ 均可取到上界。",
+          "title": "三时刻猜测概率的精确标量优化",
+          "value": "将原文给出的数学结论及其有限维模型写成精确可核验的命题。"
+        }
+      }
+    }
+  }
 }
