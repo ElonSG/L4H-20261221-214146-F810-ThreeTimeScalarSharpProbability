@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Zero violation gives one half directly even when the derivative argument would divide by zero.",
+      "clause": "threeTimeScalarSharpProbability",
+      "conclusion": "The objective is bounded and an equality witness is required at each allowed level.",
+      "definitions": "Squaring the transverse product preserves order because both sides are nonnegative.",
+      "dependencies": "Projective optimization followed by the two component Cauchy Schwarz inequality yields the stated maximum.",
+      "hypotheses": "The scalar feasibility constraint retains the visibility squared and both longitudinal complements.",
+      "nonvacuity": "Unit visibility and equal magnitudes given by the square root of one minus four times the violation suffice.",
+      "quantifiers": "All nonnegative magnitudes up to one and each violation through one quarter are tested.",
+      "scope_and_credit": "Both optimization steps on page twelve are isolated from the physical model.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "3d0de852fcba9fd87a530cab1808ec9024b75bc7830fc44c32bb9d3192042b4d",
+  "repository": "lean4human/L4H-20261221-214146-F810-ThreeTimeScalarSharpProbability",
+  "reviewer_operation": "site-review-zHldrALD1O4AfyyZyKCG8HY8JoGs74IB5E_1Cgftpyo",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Squaring the transverse product preserves order because both sides are nonnegative. The scalar feasibility constraint retains the visibility squared and both longitudinal complements. The objective is bounded and an equality witness is required at each allowed level. Projective optimization followed by the two component Cauchy Schwarz inequality yields the stated maximum.",
+  "source_digest": "eff65e6f2c37806ba0994d1693edfb1fdbff2de1ac8a223eb55a2e7702210bd3",
+  "target_id": "proposition"
+}
